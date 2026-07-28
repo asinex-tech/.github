@@ -4,7 +4,7 @@
   <img src="https://asinex.tech/logo/light-short.svg" width="112" alt="Логотип АСИНЕКС">
 </a>
 
-# АСИНЕКС
+# АСИНЕКС   |   ASINEX
 
 ### Цифровые сервисы для сложных объектов
 
